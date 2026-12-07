@@ -5,10 +5,10 @@ usesFramework:
   - 1
 sdkInfo:
   minSdkVersion: 15
-  targetSdkVersion: 35
+  targetSdkVersion: 37
 versionInfo:
-  versionCode: 319661123
-  versionName: 3.1.96.61123
+  versionCode: 319661130
+  versionName: 3.1.96.61130
 resourcesInfo:
   packageId: 127
 doNotCompress:
