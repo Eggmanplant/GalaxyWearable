@@ -5,16 +5,15 @@ usesFramework:
   - 1
 sdkInfo:
   minSdkVersion: 29
-  targetSdkVersion: 35
+  targetSdkVersion: 37
 versionInfo:
-  versionCode: 126071051
-  versionName: 2.2.13.26071051
+  versionCode: 126120151
+  versionName: 2.2.13.26120151
 resourcesInfo:
   packageId: 127
 doNotCompress:
 - arsc
 - gif
-- jpeg
 - jpg
 - ogg
 - png
